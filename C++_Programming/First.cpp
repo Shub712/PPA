@@ -6,9 +6,9 @@ int main ()
 
 {
 
-    cout<<"Jay Ganesh...\n";
+    cout<<"Jay Ganesh...\n";ghghgh
 
-
+nghghgh
 
 
 
